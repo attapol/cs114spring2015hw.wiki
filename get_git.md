@@ -1,5 +1,8 @@
 ### Git
-To facilitate distribution of assignment material and instructions, students need to use [`git`](http://git-scm.com/) on their local system.
+Following tutorial will guide you to set up `git` on your system.
+Many processes in the tutorial are heavily relying on executing command using command line interface (CLI). 
+
+* **Note that** using CLI is beyond the scope of this tutorial. Students who are not familiar with CLI, please let the instructor know. 
 
 #### On Linux
 Most major Linux distributions have `git` on their default package repositories. For example, in _Ubuntu_, it is as simple as one command to install git on the local system
